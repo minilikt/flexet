@@ -62,7 +62,7 @@ export async function contactClient({
     // Replace with your real inbox (must be verified in Resend if not on a custom domain)
     const adminEmail = await resend.emails.send({
       from: "FlexET <noreply@flexet.me>",
-      to: "abrahammulugetaadebash@gmail.com",
+      to: "support@flexet.me",
       subject: `New Contact Message from ${name}`,
       html: adminHtml,
     });

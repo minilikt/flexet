@@ -20,3 +20,4 @@ export function EmailTemplate({ name, subject, message }: EmailTemplateProps) {
     </div>
   );
 }
+
