@@ -65,7 +65,7 @@ export default function Waitlist() {
               name="email"
               required
               placeholder="Enter your email"
-              className="flex-1 px-4 py-2 rounded-full bg-black text-gray placeholder-gray-500 focus:outline-none"
+              className="flex-1 px-4 py-2 rounded-full bg-black text-white placeholder-gray-500 focus:outline-none"
               disabled={loading}
             />
             <Button

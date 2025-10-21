@@ -144,7 +144,7 @@ export const MainContent = () => {
             variant="outline"
             className="px-12 py-6 hover:bg-[#2196f3] rounded-md border-2 border-solid border-[#2196f3] bg-[#191919] font-body-large text-[#FFFFFF]"
             onClick={() => {
-              window.open("https://forms.gle/zJPRD7YBFCXG89iK9", "_blank");
+              window.open("/waitlist", "_blank");
             }}
           >
               Get Early Access
